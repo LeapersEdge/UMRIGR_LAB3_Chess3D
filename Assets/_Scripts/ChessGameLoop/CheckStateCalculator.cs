@@ -1,5 +1,3 @@
-using UnityEditor.Experimental.GraphView;
-
 namespace ChessMainLoop
 {
     public static class CheckStateCalculator
